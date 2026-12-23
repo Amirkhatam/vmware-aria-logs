@@ -5,7 +5,7 @@ description = "MCP server for VMware Aria Operations for Logs (formerly vRealize
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.11"
-authors = [{ name = "apollion69" }]
+authors = [{ name = "Amirkhatam" }]
 keywords = ["mcp", "vmware", "aria", "log-insight", "vrli", "observability"]
 classifiers = [
     "Development Status :: 4 - Beta",
@@ -18,9 +18,9 @@ dependencies = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/apollion69/vmware-aria-logs"
-Repository = "https://github.com/apollion69/vmware-aria-logs"
-Issues = "https://github.com/apollion69/vmware-aria-logs/issues"
+Homepage = "https://github.com/Amirkhatam/vmware-aria-logs"
+Repository = "https://github.com/Amirkhatam/vmware-aria-logs"
+Issues = "https://github.com/Amirkhatam/vmware-aria-logs/issues"
 
 [project.scripts]
 vmware-aria-logs = "vmware_aria_logs.server:main"
