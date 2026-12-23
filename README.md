@@ -104,7 +104,9 @@ VMware Aria Operations for Logs (Log Insight) is widely deployed in enterprise V
 - **vROps correlation** — cross-reference log events with infrastructure health in a single conversation
 - **Works on v8.x+** — tested on Aria Operations for Logs 8.18.3, gracefully degrades deprecated APIs
 
-## Also Available On
+## Upstream Project Listings
+
+These entries point to listings and releases for the original project:
 
 - [Smithery](https://smithery.ai/servers/apollion69/vmware-aria-logs)
 - [Glama](https://glama.ai/mcp/servers/apollion69/vmware-aria-logs)
